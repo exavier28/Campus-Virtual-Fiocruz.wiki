@@ -4,3 +4,5 @@ Construir Web Services seguros implica em entender as ameaças em que os serviç
 Para prover a autenticação de chaves e o gerenciamento de certificados será utilizando XML Key Management  Specification  (XKMS  2.0)
 
 Fonte: https://www.governoeletronico.gov.br/biblioteca/arquivos/seguranca-em-web-services
+
+Documentação: http://www.w3.org/TR/xkms2
