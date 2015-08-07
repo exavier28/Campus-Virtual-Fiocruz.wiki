@@ -4,5 +4,7 @@ Expectativas:
 
 1. Prover autenticação unificada para todos os sistemas;
 2. Prover autorização e permissão de usuários nos sistemas;
-3. Desenvolver integração Moodle - DsPace - Moodle Hub para reutilização de recursos educacionais;
+3. Promover reutilização de recursos educacionais;
+4. Prever historico unificado de alunos;
+
 
