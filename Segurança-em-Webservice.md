@@ -10,8 +10,8 @@ A função de validação de requisições irá verificar:
 3. Verificação de chave pública compatível com cadastro no webservice;
 
 A validação retorna dois parâmetro:
-1. Validação: true, false;
-2. Permissão:0-Nada;1-leitura;2-escrita;
+> 1. Validação: true, false;
+> 2. Permissão:0-Nada;1-leitura;2-escrita;
 
 Fonte: https://www.governoeletronico.gov.br/biblioteca/arquivos/seguranca-em-web-services
 
