@@ -7,4 +7,4 @@ Expectativas:
 3. Promover reutilização de recursos educacionais;
 4. Prever historico unificado de alunos;
 
-Ver projeto [Aqui](https://docs.google.com/document/d/1U8wqbEIKCVPJmdQhl710DxvYFj17EVHRjmg_bUqDWTM/edit?usp=sharing)
+Ver projeto [Aqui](https://docs.google.com/document/d/1U8wqbEIKCVPJmdQhl710DxvYFj17EVHRjmg_bUqDWTM/pub)
